@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Urban Chill — Professional AC Services Singapore</title>
+    <meta name="description" content="Get in touch with Urban Chill for professional air conditioning services in Singapore. Quick response, transparent quotes, and expert consultation available.">
+    <link rel="canonical" href="https://urbanchill.sg/contact.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact Urban Chill — Professional AC Services Singapore">
+    <meta property="og:description" content="Get in touch with Urban Chill for professional air conditioning services in Singapore. Quick response and expert consultation available.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://urbanchill.sg/contact.html">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">Urban Chill</a>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="case-studies.html" class="nav-link">Case Studies</a>
+                    <a href="efficiency-guide.html" class="nav-link">Efficiency Guide</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </div>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Contact Urban Chill</h1>
+                <p class="page-subtitle">Professional air conditioning services across Singapore</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2>Get In Touch</h2>
+                        <div class="info-group">
+                            <h4>Service Coverage</h4>
+                            <p>Whole of Singapore</p>
+                        </div>
+                        
+                        <div class="info-group">
+                            <h4>Location</h4>
+                            <p>Central Singapore — contact for full address</p>
+                        </div>
+                        
+                        <div class="info-group">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+65XXXXXXXX">+65-XXXX-XXXX</a></p>
+                        </div>
+                        
+                        <div class="info-group">
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@urbanchill.sg">info@urbanchill.sg</a></p>
+                        </div>
+                        
+                        <div class="info-group">
+                            <h4>Business Hours</h4>
+                            <p>Monday–Saturday: 9:00–18:00<br>Singapore Time</p>
+                        </div>
+
+                        <div class="emergency-notice">
+                            <h4>Emergency Service</h4>
+                            <p>24/7 emergency response available for critical cooling failures and commercial priority clients.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h2>Request Service Quote</h2>
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required class="form-input">
+                                <div class="error-message" id="name-error"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required class="form-input">
+                                <div class="error-message" id="email-error"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input">
+                                <div class="error-message" id="phone-error"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service-type">Service Type *</label>
+                                <select id="service-type" name="service-type" required class="form-select">
+                                    <option value="">Select service needed</option>
+                                    <option value="servicing">Routine Servicing</option>
+                                    <option value="repair">Emergency Repair</option>
+                                    <option value="installation">New Installation</option>
+                                    <option value="diagnostic">Diagnostic Check</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="error-message" id="service-type-error"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferred-datetime">Preferred Date/Time</label>
+                                <input type="text" id="preferred-datetime" name="preferred-datetime" placeholder="e.g., Next Tuesday morning, ASAP" class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" required rows="4" placeholder="Describe your air conditioning issue or requirements..." class="form-textarea"></textarea>
+                                <div class="error-message" id="message-error"></div>
+                            </div>
+
+                            <div class="privacy-notice">
+                                <p><small>We only use your contact information to respond to your inquiry. Your details will not be shared with third parties.</small></p>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                        </form>
+
+                        <!-- Form Success Message -->
+                        <div id="form-success" class="form-success" style="display: none;">
+                            <h3>Thank you for your inquiry!</h3>
+                            <p>Your message has been prepared for sending. Please send it via your email client, or contact us directly at:</p>
+                            <p><strong><a href="mailto:info@urbanchill.sg">info@urbanchill.sg</a></strong></p>
+                            <p>We typically respond within 3 hours during business hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Urban Chill</h3>
+                    <p>Serving all of Singapore</p>
+                </div>
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="case-studies.html">Case Studies</a>
+                    <a href="efficiency-guide.html">Efficiency Guide</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="mailto:info@urbanchill.sg">info@urbanchill.sg</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Urban Chill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

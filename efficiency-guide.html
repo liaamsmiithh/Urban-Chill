@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooling Efficiency Guide — Urban Chill Singapore</title>
+    <meta name="description" content="Comprehensive air conditioning efficiency guide for Singapore homes and businesses. Tools, tips, and expert advice to reduce energy costs and improve performance.">
+    <link rel="canonical" href="https://urbanchill.sg/efficiency-guide.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Cooling Efficiency Guide — Urban Chill Singapore">
+    <meta property="og:description" content="Expert air conditioning efficiency guide with tools and tips to reduce energy costs and improve performance in Singapore's climate.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://urbanchill.sg/efficiency-guide.html">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">Urban Chill</a>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="case-studies.html" class="nav-link">Case Studies</a>
+                    <a href="efficiency-guide.html" class="nav-link active">Efficiency Guide</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Cooling Efficiency Guide & Tools</h1>
+                <p class="page-subtitle">Optimize your air conditioning performance in Singapore's climate</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="intro-content">
+                    <p>In Singapore's tropical climate, air conditioning efficiency isn't just about comfort—it's about managing energy costs and extending equipment lifespan. With year-round usage and high humidity creating constant demands on cooling systems, even small efficiency improvements can result in significant savings. Our comprehensive guide provides actionable strategies tailored specifically for Singapore's unique environmental challenges.</p>
+                </div>
+
+                <!-- Quick Efficiency Checklist -->
+                <section class="checklist-section">
+                    <h2>Quick Efficiency Checklist</h2>
+                    <div class="checklist-grid">
+                        <div class="checklist-item">
+                            <h4>1. Filter Maintenance</h4>
+                            <p>Replace or clean filters every 2-4 weeks during heavy use periods. In Singapore's dusty environment, clogged filters can reduce efficiency by up to 15%.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>2. Optimal Temperature Settings</h4>
+                            <p>Set thermostats to 24-25°C for comfort with efficiency. Each degree lower can increase energy consumption by 8-10%.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>3. Outdoor Unit Clearance</h4>
+                            <p>Maintain 60cm clearance around condenser units. Remove vegetation, debris, and ensure adequate airflow for heat dissipation.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>4. Window Treatments</h4>
+                            <p>Use curtains or blinds during peak sun hours (10am-4pm) to reduce heat load. This can lower cooling demand by 15-20%.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>5. Duct Sealing</h4>
+                            <p>Inspect accessible ductwork annually for leaks. Sealed ducts can improve efficiency by 20% in ducted systems.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>6. Smart Controls</h4>
+                            <p>Use programmable thermostats or smart controls to avoid overcooling empty spaces. Schedule operation based on occupancy.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>7. Coil Cleaning</h4>
+                            <p>Professional coil cleaning annually maintains heat transfer efficiency. Dirty coils can reduce capacity by 30%.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>8. Humidity Management</h4>
+                            <p>Maintain 50-60% relative humidity. Proper humidity control reduces perceived temperature, allowing higher thermostat settings.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>9. Insulation Check</h4>
+                            <p>Ensure adequate insulation in ceilings and walls. Good insulation can reduce cooling load by 25% in Singapore's climate.</p>
+                        </div>
+                        <div class="checklist-item">
+                            <h4>10. Regular Maintenance</h4>
+                            <p>Schedule professional tune-ups twice yearly. Preventive maintenance prevents 85% of major system failures.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Energy Estimate Helper -->
+                <section class="energy-calculator">
+                    <h2>Energy Estimate Helper</h2>
+                    <p>Get a quick estimate of your air conditioning energy usage and receive personalized recommendations for your Singapore property.</p>
+                    
+                    <div class="calculator-form">
+                        <div class="form-group">
+                            <label for="unit-count">Number of AC Units:</label>
+                            <input type="number" id="unit-count" min="1" max="20" value="2" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="daily-hours">Average Daily Usage (hours):</label>
+                            <input type="number" id="daily-hours" min="1" max="24" value="12" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="unit-age">System Age:</label>
+                            <select id="unit-age" class="form-select">
+                                <option value="new">Less than 3 years</option>
+                                <option value="medium">3-8 years</option>
+                                <option value="old">8-15 years</option>
+                                <option value="very-old">Over 15 years</option>
+                            </select>
+                        </div>
+                        
+                        <button type="button" id="calculate-energy" class="btn btn-primary">Calculate Estimate</button>
+                    </div>
+                    
+                    <div id="energy-results" class="calculator-results" style="display: none;">
+                        <h3>Your Energy Estimate</h3>
+                        <div class="results-content">
+                            <p><strong>Estimated Monthly Usage:</strong> <span id="monthly-kwh"></span> kWh</p>
+                            <p><strong>Estimated Monthly Cost:</strong> S$<span id="monthly-cost"></span></p>
+                            <div id="recommendations" class="recommendations"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- When to Replace vs Repair -->
+                <section class="repair-replace-guide">
+                    <h2>When to Replace vs Repair</h2>
+                    <div class="decision-guide">
+                        <div class="decision-column">
+                            <h3>Consider Repair When:</h3>
+                            <ul>
+                                <li>System is less than 8 years old</li>
+                                <li>Repair cost is under 50% of replacement cost</li>
+                                <li>Major components (compressor, coils) are still functional</li>
+                                <li>Energy efficiency ratings are still acceptable</li>
+                                <li>Refrigerant type is still widely available</li>
+                            </ul>
+                        </div>
+                        <div class="decision-column">
+                            <h3>Consider Replacement When:</h3>
+                            <ul>
+                                <li>System is over 12 years old with frequent repairs</li>
+                                <li>Annual repair costs exceed 25% of replacement cost</li>
+                                <li>Energy bills have increased significantly despite maintenance</li>
+                                <li>Refrigerant type is being phased out (R-22, older refrigerants)</li>
+                                <li>System cannot maintain comfortable temperatures</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- FAQ Section -->
+                <section class="faq-section">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                What's the ideal temperature setting for Singapore homes?
+                                <span class="faq-icon"></span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>For optimal comfort and efficiency in Singapore, set your thermostat to 24-25°C. This provides comfortable cooling while managing energy costs. Avoid setting below 22°C as this significantly increases energy consumption without proportional comfort benefits.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                How often should I service my air conditioning in Singapore?
+                                <span class="faq-icon"></span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Due to Singapore's intensive usage conditions, we recommend professional servicing every 6 months. This includes coil cleaning, refrigerant checks, and filter replacement. Monthly filter checks are essential during heavy usage periods.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                Why is my electricity bill high despite regular maintenance?
+                                <span class="faq-icon"></span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>High bills despite maintenance often indicate system sizing issues, duct leaks, or aging components. An energy audit can identify specific inefficiencies. Sometimes upgrading to inverter technology or optimizing zone controls provides better long-term value than continued repairs.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false">
+                                Should I run my air conditioning continuously or turn it off when not home?
+                                <span class="faq-icon"></span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>In Singapore's climate, it's more efficient to maintain a moderate temperature (26-27°C) when away rather than turning off completely. This prevents excessive energy usage when restarting and maintains better humidity control. Use programmable controls to optimize automatically.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="cta-section">
+                    <h2>Need Professional Efficiency Assessment?</h2>
+                    <p>Our certified technicians can perform comprehensive efficiency audits and provide customized optimization strategies for your specific situation.</p>
+                    <div class="cta-buttons">
+                        <a href="case-studies.html" class="btn btn-primary">View Our Results</a>
+                        <a href="contact.html" class="btn btn-secondary">Schedule Assessment</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Urban Chill</h3>
+                    <p>Serving all of Singapore</p>
+                </div>
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="case-studies.html">Case Studies</a>
+                    <a href="efficiency-guide.html">Efficiency Guide</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="mailto:info@urbanchill.sg">info@urbanchill.sg</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Urban Chill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
